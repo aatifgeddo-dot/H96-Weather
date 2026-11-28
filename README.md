@@ -73,8 +73,9 @@ Dieses Projekt ist unter der **GPL-2.0-Lizenz** lizenziert – siehe die Datei [
 <a href="datenschutz.html">Datenschutzerklärung</a>
 </p>
 </footer>
+
 - **Status & Technologien:** Akuell in Entwicklung (HTML5/CSS3/JavaScript) - Fokus auf Responsives Webdesign für  mobile Endgeräte
 - **Hinweis zur Nutzung:** Dieses Respository dient ausschleßlich als Lern_- und Entwicklungsprojekt: alle Inhalte sind vorläufig.
 
-   Github | Impressum | Datenschutz 
+      Github | Impressum | Datenschutz 
 
