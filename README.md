@@ -66,6 +66,7 @@ Dieses Projekt ist unter der **GPL-2.0-Lizenz** lizenziert – siehe die Datei [
 ## Technsche Hinweis (Entwicklug)
 <li>Hauptdatei: index.html</li>
 </footer>
+
 <p>© 2026 H96 WEATER Alle Rechte vorbehalten.<p>
 <p>
 <a href="impressun.html">Impressum</a>
@@ -73,6 +74,7 @@ Dieses Projekt ist unter der **GPL-2.0-Lizenz** lizenziert – siehe die Datei [
 </p>
 </footer>
 - **Status & Technologien:** Aktuell in Entwicklung (HTML5/CSS3/JavaScrpt) - Fokus auf  Responsives Webdesign für mobile Endgeräte 
-- **Hinweis zur NUTZUNG :** Dieses Respository dient ausschleßlich als Lern_- und Entwicklungsprojekt: alle Inhalte sind vorläufig.
+- **Hinweis zur Nutzung:** Dieses Respository dient ausschleßlich als Lern_- und Entwicklungsprojekt: alle Inhalte sind vorläufig.
+
    Github | Impressum | Datenschutz 
 
