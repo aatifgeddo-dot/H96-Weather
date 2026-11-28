@@ -63,5 +63,16 @@ Eine Wetter-Webanwendung für die Stadt Hannover, entwickelt im Rahmen meiner Pr
 
 ### 📄 Lizenz
 Dieses Projekt ist unter der **GPL-2.0-Lizenz** lizenziert – siehe die Datei [LICENSE](LICENSE) für weitere Details.
-
+## Technsche Hinweis (Entwicklug)
+<li>Hauptdatei: index.html</li>
+</footer>
+<p>© 2026 H96 WEATER Alle Rechte vorbehalten.<p>
+<p>
+<a href="impressun.html">Impressum</a>
+<a href="datenschutz.html">Datenschutzerklärung</a>
+</p>
+</footer>
+- **Status & Technologien:** Aktuell in Entwicklung (HTML5/CSS3/JavaScrpt) - Fokus auf  Responsives Webdesign für mobile Endgeräte 
+- **Hinweis zur NUTZUNG :** Dieses Respository dient ausschleßlich als Lern_- und Entwicklungsprojekt: alle Inhalte sind vorläufig.
+   Github | Impressum | Datenschutz 
 
