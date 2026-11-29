@@ -1,3 +1,4 @@
+<img width="868" height="614" alt="IMG_1014" src="https://github.com/user-attachments/assets/fd9d2dac-f90b-4722-8ab9-cb8991b60997" />
  src="https://github.com/user-attachments/assets/a015d0a3-bcb4-4ecc-9f1a-c3abf2d6b6db" />
 
 # H96-Weather
