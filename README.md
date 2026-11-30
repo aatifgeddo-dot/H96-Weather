@@ -64,6 +64,7 @@ Eine Wetter-Webanwendung für die Stadt Hannover, entwickelt im Rahmen meiner Pr
 
 ### 📄 Lizenz
 Dieses Projekt ist unter der **GPL-2.0-Lizenz** lizenziert – siehe die Datei [LICENSE](LICENSE) für weitere Details.
+
 ## Technsche Hinweis (Entwicklug)
 <li>Hauptdatei: index.html</li>
 </footer>
