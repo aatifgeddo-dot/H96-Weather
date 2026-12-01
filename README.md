@@ -1,6 +1,7 @@
 <img width="868" height="614" alt="IMG_1014" src="https://github.com/user-attachments/assets/fd9d2dac-f90b-4722-8ab9-cb8991b60997" />
 
 A waether web application for Hannover city built during my programming
+
 # H96-Weather 🌤️
 
 [English](#english) | [Deutsch](#deutsch)
