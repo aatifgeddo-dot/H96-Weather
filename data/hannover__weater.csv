@@ -1,0 +1,10 @@
+
+Day,Temp_C,Humidity_Percent,Wind_kmh,Condition
+Mon,8,75,18,Cloudy
+Tue,10,68,12,Partly Sunny
+Wed,6,85,25,Rain
+Thu,9,70,15,Sunny
+Fri,11,65,10,Sunny
+Sat,7,80,20,Cloudy
+Sun,8,72,14,Partly Sunny
+
