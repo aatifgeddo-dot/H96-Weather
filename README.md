@@ -62,7 +62,7 @@ Eine Wetter-Webanwendung für die Stadt Hannover, entwickelt im Rahmen meiner Pr
 3. Öffne die Datei `index.html` im Browser oder starte deinen lokalen Entwicklungsserver.
 
 ### 📄 Lizenz
-Dieses Projekt ist unter der **GPL-2.0-Lizenz** lizenziert – siehe die Datei [LICENSE](LICENSE) für weitere Details.
+Dieses Projekt ist unter der **GPL-2.0-Lizenz** lizenziert – siehe die Datei [LICENSE](LICENSE) für weitere details.
 
 ## Technsche Hinweis (Entwicklug)
 <li>Hauptdatei: index.html</li>
