@@ -1,3 +1,4 @@
+<img width="1527" height="799" alt="Weather_PIC-1" src="https://github.com/user-attachments/assets/c2145551-d7ea-4eea-9acf-174d7924e6fe" />
 
 A waether web application for Hannover city built during my programming
 
